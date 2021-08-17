@@ -9,9 +9,9 @@ private val client = OkHttpClient.Builder().addInterceptor(interceptor).build()
 
 // Setting up retrofit builder
 private val retrofitBuilder = Retrofit.Builder()
+    .baseUrl(BASE_URL)
     .client(client)
     .addConverterFactory(GsonConverterFactory.create())
     .addCallAdapterFactory(CoroutineCallAdapterFactory())
-    .baseUrl(BASE_URL)
     .build()
 ```
