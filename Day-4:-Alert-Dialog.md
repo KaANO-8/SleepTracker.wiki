@@ -7,11 +7,11 @@ private fun showAlertDialog() {
                 setMessage(R.string.dialog_message)
                 setPositiveButton(R.string.ok,
                     DialogInterface.OnClickListener { dialog, id ->
-                        viewModel.clearSleepData()
+                        // Add action to be performed when confirm clicked
                     })
                 setNegativeButton(R.string.cancel,
                     DialogInterface.OnClickListener { dialog, id ->
-                       dialog.dismiss()
+                       // Add action to be performed when cancel clicked
                     })
             }
 
