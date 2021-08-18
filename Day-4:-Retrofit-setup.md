@@ -12,6 +12,5 @@ private val retrofitBuilder = Retrofit.Builder()
     .baseUrl(BASE_URL)
     .client(client)
     .addConverterFactory(GsonConverterFactory.create())
-    .addCallAdapterFactory(CoroutineCallAdapterFactory())
     .build()
 ```
